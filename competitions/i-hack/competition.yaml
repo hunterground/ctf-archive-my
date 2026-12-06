@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: i-hack
+name: iHack
+country: MY
+organizer:
+  name: Universiti Teknologi MARA (UiTM), Faculty of Computer and Mathematical Sciences (FSKM)
+  website: https://fskm.uitm.edu.my/
+website: https://awan.uitm.edu.my/ihack/
+description: Annual cybersecurity event and capture-the-flag competition organised by FSKM, UiTM Shah Alam.
+metadata:
+  established_year: 2006
+  recurring: true
+  formats: []
+status: active
+verification: verified
+references:
+- title: iHack 2026 official site
+  url: https://awan.uitm.edu.my/ihack/
+  type: official_website
+  accessed: '2026-12-01'
+- title: UiTM FSKM
+  url: https://fskm.uitm.edu.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The tracker lists 2006, 2007, 2008, 2010, 2012, 2013, 2016, 2018, 2022, 2024 and 2026; no editions are recorded for the missing years.

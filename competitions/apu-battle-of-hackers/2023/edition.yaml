@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2023
+competition_id: apu-battle-of-hackers
+year: 2023
+name: ASEAN Battle of Hackers 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-12-02'
+  end: '2023-12-02'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ASEAN Battle of Hackers 2023 report (APU)
+  url: https://apu.edu.my/news/asean-battle-hackers-aboh-2023-triumphs-transformations-and-cybersecurity-champions
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

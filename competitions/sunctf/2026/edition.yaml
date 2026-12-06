@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: sunctf-2026
+competition_id: sunctf
+year: 2026
+name: SUNCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-09-06'
+  end: '2026-09-06'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: SUNCTF 2026 official site
+  url: https://www.sunwaycybersecurityclub.org/sunctf
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

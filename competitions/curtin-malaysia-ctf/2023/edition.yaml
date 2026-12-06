@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: curtin-malaysia-ctf-2023
+competition_id: curtin-malaysia-ctf
+year: 2023
+name: Curtin Malaysia CTF Hackathon 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-10-14'
+  end: '2023-10-15'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Curtin CTF 2023 site (archived)
+  url: https://web.archive.org/web/20240707121347/https://ctf2023.curtin.edu.my/
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

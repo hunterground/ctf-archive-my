@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cyber-heroes-2019
+competition_id: cyber-heroes
+year: 2019
+name: Cyber Heroes Competition 2019
+status: completed
+verification: corroborated
+dates:
+  start: '2019-03-06'
+  end: '2019-03-07'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Cyber Heroes 2019 site (archived)
+  url: https://web.archive.org/web/20191230170754/http://www.cyberheroes.my/
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

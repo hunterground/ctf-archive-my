@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: umcs-ctf
+name: UMCS CTF
+country: MY
+organizer:
+  name: Universiti Malaya, Faculty of Computer Science and Information Technology (FSKTM)
+  website: https://fsktm.um.edu.my/
+website: https://umcybersec.site/
+description: Capture-the-flag at the University of Malaya Cybersecurity Summit, organised by FSKTM.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: UM Cybersecurity Summit official site
+  url: https://umcybersec.site/
+  type: official_website
+  accessed: '2026-12-01'
+- title: FSKTM, Universiti Malaya
+  url: https://fsktm.um.edu.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: UMCS is the University of Malaya Cybersecurity Summit; the CTF runs as part of it.

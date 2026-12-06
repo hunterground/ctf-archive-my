@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: hack10
+name: Hack@10
+country: MY
+organizer:
+  name: Universiti Tenaga Nasional (UNITEN), College of Computing and Informatics
+  website: https://www.uniten.edu.my/
+website: null
+description: Security competition organised by the College of Computing and Informatics, Universiti Tenaga Nasional.
+metadata:
+  established_year: 2011
+  recurring: true
+  formats: []
+status: active
+verification: corroborated
+references:
+- title: Hack@10 on Facebook
+  url: https://www.facebook.com/hack10.uniten/
+  type: organizer_announcement
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The 2026 edition is described by the organizer's social media as an international CTF hosted at UNITEN.

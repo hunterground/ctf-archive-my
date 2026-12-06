@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: rawsec-ctf-2024
+competition_id: rawsec-ctf
+year: 2024
+name: rENTAS CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-03-09'
+  end: '2024-03-09'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: rENTAS CTF 2024 announcement
+  url: https://www.facebook.com/rawsec.my/posts/pfbid0241ETD1tWhaJUz4g87HdGc34jcZt3t5s5FTzu5gdvESpMtZNtzCGZtDgCdr7APVtnl
+  type: organizer_announcement
+  accessed: '2026-12-01'
+- title: rENTAS CTF 2024 writeups
+  url: https://warlocksmurf.github.io/posts/rentasctf2024/
+  type: writeup
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hack10-2018
+competition_id: hack10
+year: 2018
+name: Hack@10 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-03-03'
+  end: '2018-03-03'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Hack@10 2018 event page
+  url: https://www.facebook.com/events/college-of-computing-and-informatics-cci-uniten/hack10-2018/159970797990443/
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

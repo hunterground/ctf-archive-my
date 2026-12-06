@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitb-2004
+competition_id: hitb
+year: 2004
+name: HITB CTF 2004
+status: completed
+verification: corroborated
+dates:
+  start: '2004-10-06'
+  end: '2004-10-07'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITBSecConf2004 page (archived)
+  url: https://web.archive.org/web/20041025081443/http://conference.hackinthebox.org/index.php
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

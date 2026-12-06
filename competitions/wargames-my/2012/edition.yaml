@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: wargames-my-2012
+competition_id: wargames-my
+year: 2012
+name: Wargames.MY 2012
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Wargames.MY 2012 site (archived)
+  url: https://web.archive.org/web/20120908170648/http://wargames.my/wgmy2012
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

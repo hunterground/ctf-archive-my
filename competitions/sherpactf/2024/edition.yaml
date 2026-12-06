@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: sherpactf-2024
+competition_id: sherpactf
+year: 2024
+name: SherpaCTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-11-23'
+  end: '2024-11-23'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: SherpaCTF 2024 recap
+  url: https://sherpasec.org/posts/sherpactf24-recap/
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

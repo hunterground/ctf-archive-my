@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: i-hack-2026
+competition_id: i-hack
+year: 2026
+name: iHack 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-17'
+  end: '2026-11-18'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: iHack 2026 official site
+  url: https://awan.uitm.edu.my/ihack/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

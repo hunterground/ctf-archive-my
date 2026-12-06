@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: wargames-my-2021
+competition_id: wargames-my
+year: 2021
+name: Wargames.MY 2021
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Wargames.MY 2021 site
+  url: https://wargames.my/2021/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

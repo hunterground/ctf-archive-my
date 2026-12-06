@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hack10-2011
+competition_id: hack10
+year: 2011
+name: Hack@10 2011
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Hack@10 2011 UNITEN institutional record
+  url: https://irepository.uniten.edu.my/entities/publication/ac436832-72c0-44a9-8e26-672d118f419e
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

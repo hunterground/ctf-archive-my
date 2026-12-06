@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: utphax-2015
+competition_id: utphax
+year: 2015
+name: UTPHAX 2015
+status: completed
+verification: corroborated
+dates:
+  start: '2015-09-11'
+  end: '2015-09-12'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: UTPHAX 2015 site (archived)
+  url: https://web.archive.org/web/20170422150046/http://utp-hax.utp.edu.my/
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: cyber-heroes
+name: Cyber Heroes
+country: MY
+organizer:
+  name: CyberSecurity Malaysia
+  website: https://www.cybersecurity.my/
+website: null
+description: National cyber security competition organised by CyberSecurity Malaysia.
+metadata:
+  established_year: 2017
+  recurring: true
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: CyberSecurity Malaysia
+  url: https://www.cybersecurity.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Cyber Heroes site (archived)
+  url: https://web.archive.org/web/20191230170754/http://www.cyberheroes.my/
+  type: third_party_archive
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The tracker separately lists F-Secure competitions that used cyberheroes.my; those are not merged into this record.

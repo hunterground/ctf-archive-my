@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: rawsec-ctf-2020
+competition_id: rawsec-ctf
+year: 2020
+name: rawSEC CTF 2020
+status: completed
+verification: corroborated
+dates:
+  start: '2020-02-19'
+  end: '2020-02-20'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: rawSEC CTF 2020 announcement
+  url: https://www.facebook.com/rawsec.my/posts/pfbid02i5F2kZ7vUWS6D7gP17Rxj5BxR6ouqwrT2STpzX6VvPGZnxK5dgjMfe5qMuKm3k7sl
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

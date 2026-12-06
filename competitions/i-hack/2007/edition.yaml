@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: i-hack-2007
+competition_id: i-hack
+year: 2007
+name: iHack 2007
+status: completed
+verification: corroborated
+dates:
+  start: '2007-08-17'
+  end: '2007-08-19'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: iHack 2007 site (archived)
+  url: https://web.archive.org/web/20071121050228/http://www.tmsk.uitm.edu.my/~i-hack/index.php
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

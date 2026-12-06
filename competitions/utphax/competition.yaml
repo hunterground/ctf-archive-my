@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: utphax
+name: UTPHAX
+country: MY
+organizer:
+  name: Universiti Teknologi PETRONAS (UTP)
+  website: https://www.utp.edu.my/
+website: https://utphax.github.io/
+description: National-level hacking competition organised by Universiti Teknologi PETRONAS.
+metadata:
+  established_year: 2014
+  recurring: true
+  formats: []
+status: unknown
+verification: verified
+references:
+- title: UTPHAX official site
+  url: https://utphax.github.io/
+  type: official_website
+  accessed: '2026-12-01'
+- title: UTPHAX about page
+  url: https://utphax.github.io/about/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Official UTPHAX pages describe it as UTP's national hacking competition. The 2016 listing places the event at UUM.

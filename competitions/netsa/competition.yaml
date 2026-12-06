@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: netsa
+name: NETSA Skill Challenge
+country: MY
+organizer:
+  name: Universiti Teknikal Malaysia Melaka (UTeM)
+  website: https://www.utem.edu.my/
+website: null
+description: National CTF cybersecurity competition hosted by Universiti Teknikal Malaysia Melaka.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: NETSA CTF 2025 report (MMU)
+  url: https://www.mmu.edu.my/2025/06/n3wbees-places-in-top-5-at-utem-netsa-ctf-2025/
+  type: other
+  accessed: '2026-12-01'
+- title: NETSA CTF 2025 report (APU)
+  url: https://www.apu.edu.my/news/apus-fsec-ss-teams-claim-all-top-honours-netsa-skill-challenge-ctf-2025
+  type: other
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Hosted by UTeM per university reports. Only one edition is recorded, so recurrence is not established.

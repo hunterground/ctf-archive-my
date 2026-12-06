@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: sunctf
+name: SUNCTF
+country: MY
+organizer:
+  name: Sunway Cybersecurity Club, Sunway University
+  website: https://www.sunwaycybersecurityclub.org/
+website: https://www.sunwaycybersecurityclub.org/sunctf
+description: Annual jeopardy-style capture-the-flag run by the Sunway Cybersecurity Club.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: SUNCTF official site
+  url: https://www.sunwaycybersecurityclub.org/sunctf
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The official site describes SUNCTF 2026 as the third edition.

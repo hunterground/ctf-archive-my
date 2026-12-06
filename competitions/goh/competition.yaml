@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: goh
+name: Game of Hackers (GOH)
+country: MY
+organizer:
+  name: UniKL MIIT Computer System Security Club
+  website: https://www.unikl.edu.my/
+website: null
+description: Capture-the-flag competition organised by the UniKL MIIT Computer System Security Club.
+metadata:
+  established_year: 2015
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: GOH official Facebook page
+  url: https://www.facebook.com/goh.uniklmiit/
+  type: organizer_announcement
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Editions before 2015 and the relationship with GreenHAT are not recorded; see the greenhat record.

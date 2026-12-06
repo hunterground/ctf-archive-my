@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nexsec-2025
+competition_id: nexsec
+year: 2025
+name: NEXSEC 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-12-18'
+  end: '2025-12-19'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: NEXSEC 2025 announcement
+  url: https://www.linkedin.com/posts/syazwannmarzuki_nexsec2025-ugcPost-7430903105069944832-My-q/
+  type: other
+  accessed: '2026-12-01'
+- title: NEXSEC 2025 report (APU)
+  url: https://www.apu.edu.my/news/apus-cyber-champs-take-1st-and-2nd-place-intervarsity-cyber-forensics-challenge-2025
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

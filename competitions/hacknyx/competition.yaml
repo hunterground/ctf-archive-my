@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: hacknyx
+name: HackNyx CTF
+country: MY
+organizer:
+  name: GMI CYSEC Club, German-Malaysian Institute (GMI)
+  website: https://www.gmi.edu.my/
+website: null
+description: National-level university CTF hosted by the GMI CYSEC Club at the German-Malaysian Institute.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: HackNyx CTF 2026 announcement (GMI CYSEC)
+  url: https://www.linkedin.com/posts/activity-7463488734890536962-1azp
+  type: organizer_announcement
+  accessed: '2026-12-01'
+- title: GMI
+  url: https://www.gmi.edu.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The organizer describes HackNyx 2026 as GMI CYSEC's first national-level CTF after two years of internal CTFs.

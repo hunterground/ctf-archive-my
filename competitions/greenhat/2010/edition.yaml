@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: greenhat-2010
+competition_id: greenhat
+year: 2010
+name: GreenHAT 2010
+status: completed
+verification: corroborated
+dates:
+  start: '2010-11-27'
+  end: '2010-11-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GreenHAT 2010 page
+  url: https://www.facebook.com/profile.php?id=100079291847225
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

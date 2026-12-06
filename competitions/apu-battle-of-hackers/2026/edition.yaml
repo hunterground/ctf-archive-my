@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2026
+competition_id: apu-battle-of-hackers
+year: 2026
+name: International Battle of Hackers 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-14'
+  end: '2026-11-14'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Battle of Hackers official site
+  url: https://battleofhackers.com/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

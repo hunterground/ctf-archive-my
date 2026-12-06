@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: utphax-2016
+competition_id: utphax
+year: 2016
+name: UTPHAX 2016
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: UTPHAX 2016 listing
+  url: https://web.archive.org/web/20170203043952/https://cybersocks.org/malaysia
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

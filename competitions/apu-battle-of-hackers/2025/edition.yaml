@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2025
+competition_id: apu-battle-of-hackers
+year: 2025
+name: International Battle of Hackers 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-11-29'
+  end: '2025-11-29'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: IBOH 2025 report (APU)
+  url: https://www.apu.edu.my/news/iboh-2025-stage-two-attack-and-defence-new-arena-brightest-cyber-minds
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

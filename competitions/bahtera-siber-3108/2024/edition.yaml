@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2024
+competition_id: bahtera-siber-3108
+year: 2024
+name: 3108 CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-08-30'
+  end: '2024-08-31'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 3108 CTF 2024 announcement
+  url: https://x.com/_rectifyq/status/1826623439102509266
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

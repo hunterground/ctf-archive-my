@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: siber-siaga-2024
+competition_id: siber-siaga
+year: 2024
+name: Siber Siaga CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-08-06'
+  end: '2024-08-08'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: iHack/Siber Siaga 2024 official TikTok
+  url: https://www.tiktok.com/@ihackuitm2024
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

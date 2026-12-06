@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: mncc-infosec
+name: INFOSEC
+country: MY
+organizer:
+  name: Malaysian National Computer Confederation (MNCC)
+  website: https://mncc.com.my/
+website: null
+description: Capture-the-flag competition held at MNCC's INFOSEC 2002 event at IMATEC, Bukit Kiara, Kuala Lumpur.
+metadata:
+  established_year: 2002
+  recurring: true
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: Malaysian National Computer Confederation (MNCC)
+  url: https://mncc.com.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: INFOSEC 2002 CTF page (archived)
+  url: https://web.archive.org/web/20021010072920/http://www.mncc.com.my/infosec2002/ctf.html
+  type: third_party_archive
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: 'Only the 2002 edition is recorded: the tracker''s 2003 entry links to a HITB CTF page, so it is not evidence of a separate INFOSEC edition.'

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: sunctf-2025
+competition_id: sunctf
+year: 2025
+name: SUNCTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-30'
+  end: '2025-08-30'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: SUNCTF 2025 announcement
+  url: https://www.linkedin.com/posts/everyone-we-have-officially-extended-the-share-7356694324220166145--tgA/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

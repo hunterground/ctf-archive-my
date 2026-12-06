@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hitb
+name: HITB CTF
+country: MY
+organizer:
+  name: Hack In The Box (HITB)
+  website: https://conference.hitb.org/
+website: https://conference.hitb.org/
+description: Capture-the-flag competition at the HITBSecConf conferences in Kuala Lumpur.
+metadata:
+  established_year: 2003
+  recurring: true
+  formats:
+  - attack-defense
+status: unknown
+verification: corroborated
+references:
+- title: HITB conferences
+  url: https://conference.hitb.org/
+  type: official_website
+  accessed: '2026-12-01'
+- title: HITBSecConf2014 Kuala Lumpur CTF page
+  url: https://archive.conference.hitb.org/hitbsecconf2014kul/capture-the-flag/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: 'Scope note: HITB is an international conference series. Only the Kuala Lumpur CTF editions are recorded. The 2002 tracker entry points to the 2003 CTF page and was not imported as a separate edition. HITB''s Malaysian corporate registration was not independently checked; organizer identity is based on the Malaysian HITBSecConf editions.'

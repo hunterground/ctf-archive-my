@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: wargames-my
+name: Wargames.MY CTF
+country: MY
+organizer:
+  name: Wargames.MY
+  website: https://wargames.my/
+website: https://wargames.my/
+description: 24-hour online jeopardy CTF providing a platform for Malaysian IT security enthusiasts.
+metadata:
+  established_year: 2011
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: Wargames.MY
+  url: https://wargames.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Wargames.MY on CTFtime
+  url: https://ctftime.org/ctf/1038
+  type: third_party_archive
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The tracker lists editions in 2011, 2012, 2015-2024; no 2013, 2014 or post-2024 editions are recorded.

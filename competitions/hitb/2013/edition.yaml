@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitb-2013
+competition_id: hitb
+year: 2013
+name: HITB CTF 2013
+status: completed
+verification: corroborated
+dates:
+  start: '2013-10-14'
+  end: '2013-10-15'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITBSecConf2013 Kuala Lumpur page
+  url: https://archive.conference.hitb.org/hitbsecconf2013kul/index.html_p=38.html
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

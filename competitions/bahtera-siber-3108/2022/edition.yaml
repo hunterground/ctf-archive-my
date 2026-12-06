@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2022
+competition_id: bahtera-siber-3108
+year: 2022
+name: 3108 CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-08-26'
+  end: '2022-08-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 3108 CTF 2022 site (archived)
+  url: https://web.archive.org/web/20220820080110/https://ctf.bahterasiber.my/
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

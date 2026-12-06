@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: sunctf-2024
+competition_id: sunctf
+year: 2024
+name: SUNCTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: SUNCTF 2024 challenge repository
+  url: https://github.com/Wowiee3/SunwayCTF-challs
+  type: official_repository
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

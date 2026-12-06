@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2024
+competition_id: apu-battle-of-hackers
+year: 2024
+name: International Battle of Hackers 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-09-28'
+  end: '2024-09-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: IBOH 2024 announcement
+  url: https://www.instagram.com/reel/C_Pk9HGvHXb/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitb-2007
+competition_id: hitb
+year: 2007
+name: HITB CTF 2007
+status: completed
+verification: corroborated
+dates:
+  start: '2007-09-03'
+  end: '2007-09-06'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITBSecConf2007 KL page (archived)
+  url: https://web.archive.org/web/20071009012332/http://conference.hitb.org/hitbsecconf2007kl/?page_id=61
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

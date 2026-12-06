@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: kpmg-cyber-security-challenge-2018
+competition_id: kpmg-cyber-security-challenge
+year: 2018
+name: KPMG Cyber Security Challenge 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-11-28'
+  end: '2018-11-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: KPMG Cyber Security Challenge 2018 announcement
+  url: https://www.facebook.com/100064725964802/posts/2078142802237138/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2023
+competition_id: bahtera-siber-3108
+year: 2023
+name: 3108 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-08-26'
+  end: '2023-08-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 3108 CTF 2023 writeups repository
+  url: https://github.com/OP-dash/BahteraSiber2023
+  type: official_repository
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

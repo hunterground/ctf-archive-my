@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: kpmg-cyber-security-challenge
+name: KPMG Cyber Security Challenge
+country: MY
+organizer:
+  name: KPMG Malaysia
+  website: https://kpmg.com/my/
+website: null
+description: Cyber security challenge for undergraduates organised by KPMG Malaysia.
+metadata:
+  established_year: 2015
+  recurring: true
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: KPMG Malaysia
+  url: https://kpmg.com/my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Organizer identity is KPMG Malaysia; the archive treats the Malaysian member firm as the organizer.

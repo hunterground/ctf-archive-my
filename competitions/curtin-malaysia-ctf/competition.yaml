@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: curtin-malaysia-ctf
+name: Curtin Malaysia CTF Hackathon
+country: MY
+organizer:
+  name: Curtin University Malaysia, Department of Electrical and Computer Engineering
+  website: https://curtin.edu.my/
+website: https://curtin.edu.my/event/capture-the-flag/
+description: Annual 24-hour online CTF hackathon hosted by Curtin University Malaysia with the Sarawak Digital Economy Corporation (SDEC).
+metadata:
+  established_year: 2023
+  recurring: true
+  formats: []
+status: active
+verification: verified
+references:
+- title: Curtin Malaysia CTF Hackathon official page
+  url: https://curtin.edu.my/event/capture-the-flag/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The official page names the Department of Electrical and Computer Engineering and SDEC as host and co-organiser.

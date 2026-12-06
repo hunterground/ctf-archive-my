@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2026
+competition_id: bahtera-siber-3108
+year: 2026
+name: 3108 CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-08-29'
+  end: '2026-08-29'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 3108 CTF 2026 announcement
+  url: https://www.linkedin.com/posts/bahteradigitech_3108ctf-bahterasiber3108-ctf-activity-7495714309696573440-wIWe
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: liga-ctf
+name: LIGA CTF
+country: MY
+organizer:
+  name: OWASP Kuala Lumpur
+  website: https://owasp.org/www-chapter-kuala-lumpur/
+website: https://appsecmy.com/pages/liga-ctf-2026
+description: Six-weekend category-focused CTF league organised by OWASP Kuala Lumpur.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats: []
+status: active
+verification: verified
+references:
+- title: LIGA CTF 2026 official page
+  url: https://appsecmy.com/pages/liga-ctf-2026
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The official page describes a six-weekend league running from May to July 2026, organised by OWASP Kuala Lumpur; exact weekend dates are not recorded here.

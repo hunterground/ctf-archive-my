@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: siber-siaga-2025
+competition_id: siber-siaga
+year: 2025
+name: Siber Siaga CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-09-30'
+  end: '2025-09-30'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Siber Siaga CTF 2025 page (Mindmatics)
+  url: https://mindmatics.my/siber-siaga-capture-the-flag-code-combat/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

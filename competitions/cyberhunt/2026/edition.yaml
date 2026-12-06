@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cyberhunt-2026
+competition_id: cyberhunt
+year: 2026
+name: The Amazing CyberHunt 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-07-18'
+  end: '2026-07-18'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CyberHunt 2026 official site
+  url: https://cyberhuntutar.wixsite.com/ctf2026
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

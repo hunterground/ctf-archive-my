@@ -2,4 +2,43 @@
 # Copy items from templates/archive.yaml into repositories.
 # A registry entry is not permission to redistribute its contents.
 schema_version: "1.0"
-repositories: []
+repositories:
+  - schema_version: "1.0"
+    id: malaysian-ctf-tracker
+    name: Malaysian CTF Tracker
+    source:
+      type: github
+      url: https://github.com/rectifyq/malaysian-ctf-tracker
+      owner: rectifyq
+      repository: malaysian-ctf-tracker
+      branch: main
+      commit: null
+      path: data.json
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: unknown
+      name: null
+      url: https://github.com/rectifyq
+    access:
+      visibility: public
+      access_date: "2026-12-01"
+    content_types: []
+    challenge_count: null
+    categories: []
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-01"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: Malaysian CTF Tracker data.json
+        url: https://raw.githubusercontent.com/rectifyq/malaysian-ctf-tracker/refs/heads/main/data.json
+        type: other
+        accessed: "2026-12-01"
+    notes: >-
+      Third-party index used to seed competition and edition discovery. It is
+      not a challenge repository and does not establish redistribution rights
+      for any linked material.

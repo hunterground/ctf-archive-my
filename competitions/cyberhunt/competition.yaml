@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: cyberhunt
+name: The Amazing CyberHunt
+country: MY
+organizer:
+  name: Universiti Tunku Abdul Rahman (UTAR), Faculty of Information and Communication Technology
+  website: https://www.utar.edu.my/
+website: https://cyberhuntutar.wixsite.com/ctf2026
+description: Intervarsity capture-the-flag organised by UTAR's Faculty of Information and Communication Technology.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats: []
+status: active
+verification: corroborated
+references:
+- title: CyberHunt 2023 report (UTAR News)
+  url: https://news.utar.edu.my/news/2023/July/25/01/01.html
+  type: other
+  accessed: '2026-12-01'
+- title: CyberHunt 2026 official site
+  url: https://cyberhuntutar.wixsite.com/ctf2026
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The tracker lists 2023, 2024 and 2026; no 2025 edition is recorded.

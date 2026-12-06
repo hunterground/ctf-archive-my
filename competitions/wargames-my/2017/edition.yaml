@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: wargames-my-2017
+competition_id: wargames-my
+year: 2017
+name: Wargames.MY 2017
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Wargames.MY 2017 site
+  url: https://wargames.my/2017/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

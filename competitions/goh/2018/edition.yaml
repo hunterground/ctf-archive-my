@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: goh-2018
+competition_id: goh
+year: 2018
+name: GOH 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-04-25'
+  end: '2018-04-25'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GOH 2018 recap video
+  url: https://www.facebook.com/reel/369030152233862
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

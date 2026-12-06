@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: goh-2015
+competition_id: goh
+year: 2015
+name: GOH 2015
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GOH official Facebook page
+  url: https://www.facebook.com/goh.uniklmiit/
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

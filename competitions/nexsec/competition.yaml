@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: nexsec
+name: NEXSEC
+country: MY
+organizer:
+  name: Malaysian Communications and Multimedia Commission (MCMC)
+  website: https://www.mcmc.gov.my/
+website: https://www.mcmc.gov.my/en/nexsec2026
+description: MCMC's annual cybersecurity programme, which includes a national CTF competition.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats: []
+status: active
+verification: verified
+references:
+- title: NEXSEC 2026 official page (MCMC)
+  url: https://www.mcmc.gov.my/en/nexsec2026
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: NEXSEC 2026 is described by MCMC as its annual cybersecurity programme; the 2026 month is not stated on the page saved for this record.

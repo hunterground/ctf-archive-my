@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: wargames-my-2015
+competition_id: wargames-my
+year: 2015
+name: Wargames.MY 2015
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Wargames.MY 2015 challenge writeup
+  url: https://blog.rz.my/2015/05/wargamesmy-2015-challenge-7.html
+  type: writeup
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

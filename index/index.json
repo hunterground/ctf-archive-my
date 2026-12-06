@@ -1,0 +1,915 @@
+{
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Battle of Hackers 2021",
+          "path": "competitions/apu-battle-of-hackers/2021",
+          "rounds": [],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "Battle of Hackers 2022",
+          "path": "competitions/apu-battle-of-hackers/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "ASEAN Battle of Hackers 2023",
+          "path": "competitions/apu-battle-of-hackers/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "International Battle of Hackers 2024",
+          "path": "competitions/apu-battle-of-hackers/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "International Battle of Hackers 2025",
+          "path": "competitions/apu-battle-of-hackers/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "International Battle of Hackers 2026",
+          "path": "competitions/apu-battle-of-hackers/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "apu-battle-of-hackers",
+      "name": "Battle of Hackers (BOH)",
+      "path": "competitions/apu-battle-of-hackers"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "3108 CTF 2021",
+          "path": "competitions/bahtera-siber-3108/2021",
+          "rounds": [],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "3108 CTF 2022",
+          "path": "competitions/bahtera-siber-3108/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "3108 CTF 2023",
+          "path": "competitions/bahtera-siber-3108/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "3108 CTF 2024",
+          "path": "competitions/bahtera-siber-3108/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "3108 CTF 2025",
+          "path": "competitions/bahtera-siber-3108/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "3108 CTF 2026",
+          "path": "competitions/bahtera-siber-3108/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "bahtera-siber-3108",
+      "name": "3108 CTF",
+      "path": "competitions/bahtera-siber-3108"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Curtin Malaysia CTF Hackathon 2023",
+          "path": "competitions/curtin-malaysia-ctf/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Curtin Malaysia CTF Hackathon 2024",
+          "path": "competitions/curtin-malaysia-ctf/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Curtin Malaysia CTF Hackathon 2025",
+          "path": "competitions/curtin-malaysia-ctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "Curtin Malaysia CTF Hackathon 2026",
+          "path": "competitions/curtin-malaysia-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "curtin-malaysia-ctf",
+      "name": "Curtin Malaysia CTF Hackathon",
+      "path": "competitions/curtin-malaysia-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Cyber Heroes Competition 2017",
+          "path": "competitions/cyber-heroes/2017",
+          "rounds": [],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "Cyber Heroes Competition 2019",
+          "path": "competitions/cyber-heroes/2019",
+          "rounds": [],
+          "year": 2019
+        }
+      ],
+      "id": "cyber-heroes",
+      "name": "Cyber Heroes",
+      "path": "competitions/cyber-heroes"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "The Amazing CyberHunt 2023",
+          "path": "competitions/cyberhunt/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "The Amazing CyberHunt 2024",
+          "path": "competitions/cyberhunt/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "The Amazing CyberHunt 2026",
+          "path": "competitions/cyberhunt/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "cyberhunt",
+      "name": "The Amazing CyberHunt",
+      "path": "competitions/cyberhunt"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CYDES Cyber Warzone 2023",
+          "path": "competitions/cydes-cyber-warzone/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "CYDES Cyber Warzone 2025",
+          "path": "competitions/cydes-cyber-warzone/2025",
+          "rounds": [],
+          "year": 2025
+        }
+      ],
+      "id": "cydes-cyber-warzone",
+      "name": "CYDES Cyber Warzone",
+      "path": "competitions/cydes-cyber-warzone"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Girls in CTF 2023",
+          "path": "competitions/girls-in-ctf/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Girls in CTF 2024",
+          "path": "competitions/girls-in-ctf/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Girls in CTF 2025",
+          "path": "competitions/girls-in-ctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "Girls in CTF 2026",
+          "path": "competitions/girls-in-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "girls-in-ctf",
+      "name": "Girls in CTF",
+      "path": "competitions/girls-in-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "GOH 2015",
+          "path": "competitions/goh/2015",
+          "rounds": [],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "GOH 2016",
+          "path": "competitions/goh/2016",
+          "rounds": [],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "GOH 2017",
+          "path": "competitions/goh/2017",
+          "rounds": [],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "GOH 2018",
+          "path": "competitions/goh/2018",
+          "rounds": [],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "GOH 2019",
+          "path": "competitions/goh/2019",
+          "rounds": [],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "GOH CTF 2023",
+          "path": "competitions/goh/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "GOH 2025",
+          "path": "competitions/goh/2025",
+          "rounds": [],
+          "year": 2025
+        }
+      ],
+      "id": "goh",
+      "name": "Game of Hackers (GOH)",
+      "path": "competitions/goh"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "GreenHAT 2010",
+          "path": "competitions/greenhat/2010",
+          "rounds": [],
+          "year": 2010
+        },
+        {
+          "divisions": [],
+          "name": "KL GreenHAT Challenge 2011",
+          "path": "competitions/greenhat/2011",
+          "rounds": [],
+          "year": 2011
+        }
+      ],
+      "id": "greenhat",
+      "name": "KL GreenHAT Challenge",
+      "path": "competitions/greenhat"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Hack@10 2011",
+          "path": "competitions/hack10/2011",
+          "rounds": [],
+          "year": 2011
+        },
+        {
+          "divisions": [],
+          "name": "Hack@10 2012",
+          "path": "competitions/hack10/2012",
+          "rounds": [],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "Hack@10 2018",
+          "path": "competitions/hack10/2018",
+          "rounds": [],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "Hack@10 International CTF 2026",
+          "path": "competitions/hack10/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "hack10",
+      "name": "Hack@10",
+      "path": "competitions/hack10"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "HackNyx CTF 2026",
+          "path": "competitions/hacknyx/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "hacknyx",
+      "name": "HackNyx CTF",
+      "path": "competitions/hacknyx"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "HITB CTF 2003",
+          "path": "competitions/hitb/2003",
+          "rounds": [],
+          "year": 2003
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2004",
+          "path": "competitions/hitb/2004",
+          "rounds": [],
+          "year": 2004
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2005",
+          "path": "competitions/hitb/2005",
+          "rounds": [],
+          "year": 2005
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2006",
+          "path": "competitions/hitb/2006",
+          "rounds": [],
+          "year": 2006
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2007",
+          "path": "competitions/hitb/2007",
+          "rounds": [],
+          "year": 2007
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2008",
+          "path": "competitions/hitb/2008",
+          "rounds": [],
+          "year": 2008
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2009",
+          "path": "competitions/hitb/2009",
+          "rounds": [],
+          "year": 2009
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2010",
+          "path": "competitions/hitb/2010",
+          "rounds": [],
+          "year": 2010
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2011",
+          "path": "competitions/hitb/2011",
+          "rounds": [],
+          "year": 2011
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2012",
+          "path": "competitions/hitb/2012",
+          "rounds": [],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2013",
+          "path": "competitions/hitb/2013",
+          "rounds": [],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "HITB CTF 2014",
+          "path": "competitions/hitb/2014",
+          "rounds": [],
+          "year": 2014
+        }
+      ],
+      "id": "hitb",
+      "name": "HITB CTF",
+      "path": "competitions/hitb"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "iHack 2006",
+          "path": "competitions/i-hack/2006",
+          "rounds": [],
+          "year": 2006
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2007",
+          "path": "competitions/i-hack/2007",
+          "rounds": [],
+          "year": 2007
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2008",
+          "path": "competitions/i-hack/2008",
+          "rounds": [],
+          "year": 2008
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2010",
+          "path": "competitions/i-hack/2010",
+          "rounds": [],
+          "year": 2010
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2012",
+          "path": "competitions/i-hack/2012",
+          "rounds": [],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2013",
+          "path": "competitions/i-hack/2013",
+          "rounds": [],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2016",
+          "path": "competitions/i-hack/2016",
+          "rounds": [],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2018",
+          "path": "competitions/i-hack/2018",
+          "rounds": [],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2022",
+          "path": "competitions/i-hack/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2024",
+          "path": "competitions/i-hack/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "iHack 2026",
+          "path": "competitions/i-hack/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "i-hack",
+      "name": "iHack",
+      "path": "competitions/i-hack"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "KPMG Cyber Security Challenge 2015",
+          "path": "competitions/kpmg-cyber-security-challenge/2015",
+          "rounds": [],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "KPMG Cyber Security Challenge 2016",
+          "path": "competitions/kpmg-cyber-security-challenge/2016",
+          "rounds": [],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "KPMG Cyber Security Challenge 2017",
+          "path": "competitions/kpmg-cyber-security-challenge/2017",
+          "rounds": [],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "KPMG Cyber Security Challenge 2018",
+          "path": "competitions/kpmg-cyber-security-challenge/2018",
+          "rounds": [],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "KPMG Cyber Security Challenge 2019",
+          "path": "competitions/kpmg-cyber-security-challenge/2019",
+          "rounds": [],
+          "year": 2019
+        }
+      ],
+      "id": "kpmg-cyber-security-challenge",
+      "name": "KPMG Cyber Security Challenge",
+      "path": "competitions/kpmg-cyber-security-challenge"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "LIGA CTF 2026",
+          "path": "competitions/liga-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "liga-ctf",
+      "name": "LIGA CTF",
+      "path": "competitions/liga-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "INFOSEC 2002 CTF",
+          "path": "competitions/mncc-infosec/2002",
+          "rounds": [],
+          "year": 2002
+        }
+      ],
+      "id": "mncc-infosec",
+      "name": "INFOSEC",
+      "path": "competitions/mncc-infosec"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "NETSA Skill Challenge CTF 2025",
+          "path": "competitions/netsa/2025",
+          "rounds": [],
+          "year": 2025
+        }
+      ],
+      "id": "netsa",
+      "name": "NETSA Skill Challenge",
+      "path": "competitions/netsa"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "NEXSEC 2025",
+          "path": "competitions/nexsec/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "NEXSEC 2026",
+          "path": "competitions/nexsec/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "nexsec",
+      "name": "NEXSEC",
+      "path": "competitions/nexsec"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "rawSEC CTF 2020",
+          "path": "competitions/rawsec-ctf/2020",
+          "rounds": [],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "rENTAS CTF 2023",
+          "path": "competitions/rawsec-ctf/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "rENTAS CTF 2024",
+          "path": "competitions/rawsec-ctf/2024",
+          "rounds": [],
+          "year": 2024
+        }
+      ],
+      "id": "rawsec-ctf",
+      "name": "rawSEC CTF",
+      "path": "competitions/rawsec-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "RE:UN10N CTF 2025",
+          "path": "competitions/reun10n-ctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "RE:UN10N CTF 2026",
+          "path": "competitions/reun10n-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "reun10n-ctf",
+      "name": "RE:UN10N CTF",
+      "path": "competitions/reun10n-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "SherpaCTF 2024",
+          "path": "competitions/sherpactf/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "SherpaCTF 2025",
+          "path": "competitions/sherpactf/2025",
+          "rounds": [],
+          "year": 2025
+        }
+      ],
+      "id": "sherpactf",
+      "name": "SherpaCTF",
+      "path": "competitions/sherpactf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Siber Siaga CTF 2023",
+          "path": "competitions/siber-siaga/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Siber Siaga CTF 2024",
+          "path": "competitions/siber-siaga/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Siber Siaga CTF 2025",
+          "path": "competitions/siber-siaga/2025",
+          "rounds": [],
+          "year": 2025
+        }
+      ],
+      "id": "siber-siaga",
+      "name": "Siber Siaga CTF (Code Combat)",
+      "path": "competitions/siber-siaga"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "SUNCTF 2024",
+          "path": "competitions/sunctf/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "SUNCTF 2025",
+          "path": "competitions/sunctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "SUNCTF 2026",
+          "path": "competitions/sunctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "sunctf",
+      "name": "SUNCTF",
+      "path": "competitions/sunctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UMCS CTF 2025",
+          "path": "competitions/umcs-ctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "UMCS CTF 2026",
+          "path": "competitions/umcs-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "umcs-ctf",
+      "name": "UMCS CTF",
+      "path": "competitions/umcs-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UTPHAX 2014",
+          "path": "competitions/utphax/2014",
+          "rounds": [],
+          "year": 2014
+        },
+        {
+          "divisions": [],
+          "name": "UTPHAX 2015",
+          "path": "competitions/utphax/2015",
+          "rounds": [],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "UTPHAX 2016",
+          "path": "competitions/utphax/2016",
+          "rounds": [],
+          "year": 2016
+        }
+      ],
+      "id": "utphax",
+      "name": "UTPHAX",
+      "path": "competitions/utphax"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2011",
+          "path": "competitions/wargames-my/2011",
+          "rounds": [],
+          "year": 2011
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2012",
+          "path": "competitions/wargames-my/2012",
+          "rounds": [],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2015",
+          "path": "competitions/wargames-my/2015",
+          "rounds": [],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2016",
+          "path": "competitions/wargames-my/2016",
+          "rounds": [],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2017",
+          "path": "competitions/wargames-my/2017",
+          "rounds": [],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2018",
+          "path": "competitions/wargames-my/2018",
+          "rounds": [],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2019",
+          "path": "competitions/wargames-my/2019",
+          "rounds": [],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2020",
+          "path": "competitions/wargames-my/2020",
+          "rounds": [],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2021",
+          "path": "competitions/wargames-my/2021",
+          "rounds": [],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2022",
+          "path": "competitions/wargames-my/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2023",
+          "path": "competitions/wargames-my/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Wargames.MY 2024",
+          "path": "competitions/wargames-my/2024",
+          "rounds": [],
+          "year": 2024
+        }
+      ],
+      "id": "wargames-my",
+      "name": "Wargames.MY CTF",
+      "path": "competitions/wargames-my"
+    }
+  ],
+  "schema_version": "1.0"
+}

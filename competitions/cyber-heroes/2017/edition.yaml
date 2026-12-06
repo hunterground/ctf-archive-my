@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cyber-heroes-2017
+competition_id: cyber-heroes
+year: 2017
+name: Cyber Heroes Competition 2017
+status: completed
+verification: corroborated
+dates:
+  start: '2017-12-04'
+  end: '2017-12-05'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Cyber Heroes 2017 report (New Straits Times)
+  url: https://www.nst.com.my/education/2017/12/313846/securing-cyber-security-all-fronts
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

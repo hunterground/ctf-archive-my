@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hack10-2012
+competition_id: hack10
+year: 2012
+name: Hack@10 2012
+status: completed
+verification: corroborated
+dates:
+  start: '2012-04-07'
+  end: '2012-04-08'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Hack@10 2012 announcement (UTM) (archived)
+  url: https://web.archive.org/web/20120414201304/http://webs.cs.utm.my/newsevent/309
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

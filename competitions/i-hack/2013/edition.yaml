@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: i-hack-2013
+competition_id: i-hack
+year: 2013
+name: iHack 2013
+status: completed
+verification: corroborated
+dates:
+  start: '2013-04-13'
+  end: '2013-04-13'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: iHack 2013 competitions page (archived)
+  url: https://web.archive.org/web/20130316034445/http://www.uitm-ihack.edu.my/2013/competitions
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

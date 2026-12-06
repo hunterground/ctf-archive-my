@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cydes-cyber-warzone-2025
+competition_id: cydes-cyber-warzone
+year: 2025
+name: CYDES Cyber Warzone 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-07-02'
+  end: '2025-07-02'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CYDES 2025 ICS CTF post
+  url: https://www.linkedin.com/posts/badgetobreach-ics-ctf-share-7332686019579781120-JLJD/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

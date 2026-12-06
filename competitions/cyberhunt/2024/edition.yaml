@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cyberhunt-2024
+competition_id: cyberhunt
+year: 2024
+name: The Amazing CyberHunt 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-07-20'
+  end: '2024-07-20'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CyberHunt 2024 report (UTAR News)
+  url: https://news.utar.edu.my/news/2024/July/30/02/02.html
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

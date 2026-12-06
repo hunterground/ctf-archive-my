@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: siber-siaga
+name: Siber Siaga CTF (Code Combat)
+country: MY
+organizer:
+  name: Bahagian Siber dan Elektromagnetik Pertahanan (BSEP), Ministry of Defence Malaysia; co-organised with APU
+  website: null
+website: https://mindmatics.my/siber-siaga-capture-the-flag-code-combat/
+description: National cybersecurity competition held alongside CyberDSA and Siber Siaga, organised by BSEP and APU.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats: []
+status: unknown
+verification: verified
+references:
+- title: Siber Siaga CTF page (Mindmatics)
+  url: https://mindmatics.my/siber-siaga-capture-the-flag-code-combat/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Mindmatics describes the event as organised by BSEP and APU, sponsored by Mindmatics Sdn Bhd.

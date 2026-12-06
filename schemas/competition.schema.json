@@ -26,7 +26,8 @@
       "minLength": 1
     },
     "country": {
-      "const": "my"
+      "description": "Uppercase ISO 3166-1 alpha-2 code. The tracker feed id is this code in lowercase.",
+      "const": "MY"
     },
     "organizer": {
       "anyOf": [

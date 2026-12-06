@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: curtin-malaysia-ctf-2024
+competition_id: curtin-malaysia-ctf
+year: 2024
+name: Curtin Malaysia CTF Hackathon 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-10-14'
+  end: '2024-10-15'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Curtin CTF Hackathon 2024 report
+  url: https://news.curtin.edu.my/news/curtin-malaysia-ctf-hackathon-2024-unveils-top-cybersecurity-talents/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

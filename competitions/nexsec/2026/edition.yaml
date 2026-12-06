@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: nexsec-2026
+competition_id: nexsec
+year: 2026
+name: NEXSEC 2026
+status: completed
+verification: verified
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: NEXSEC 2026 official page (MCMC)
+  url: https://www.mcmc.gov.my/en/nexsec2026
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

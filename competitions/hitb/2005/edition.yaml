@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitb-2005
+competition_id: hitb
+year: 2005
+name: HITB CTF 2005
+status: completed
+verification: corroborated
+dates:
+  start: '2005-09-28'
+  end: '2005-09-29'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITBSecConf2005 KL CTF page (archived)
+  url: https://web.archive.org/web/20051208084946/http://conference.hackinthebox.org/hitbsecconf2005kl/index.php?cat=5
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: wargames-my-2024
+competition_id: wargames-my
+year: 2024
+name: Wargames.MY 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-12-28'
+  end: '2024-12-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Wargames.MY 2024 site
+  url: https://wargames.my/2024/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

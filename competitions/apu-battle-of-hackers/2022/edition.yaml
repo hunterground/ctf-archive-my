@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2022
+competition_id: apu-battle-of-hackers
+year: 2022
+name: Battle of Hackers 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-10-27'
+  end: '2022-10-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: APU Battle of Hackers 2022 page (archived)
+  url: https://web.archive.org/web/20240707124835/https://www.apu.edu.my/media/news/2747
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

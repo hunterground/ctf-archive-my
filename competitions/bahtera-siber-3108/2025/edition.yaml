@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2025
+competition_id: bahtera-siber-3108
+year: 2025
+name: 3108 CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-29'
+  end: '2025-08-30'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 3108 CTF 2025 announcement
+  url: https://x.com/bahterasiber/status/1962718798374674785
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hacknyx-2026
+competition_id: hacknyx
+year: 2026
+name: HackNyx CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-06-20'
+  end: '2026-06-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HackNyx CTF 2026 announcement (GMI CYSEC)
+  url: https://www.linkedin.com/posts/activity-7463488734890536962-1azp
+  type: organizer_announcement
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

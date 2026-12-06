@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: umcs-ctf-2026
+competition_id: umcs-ctf
+year: 2026
+name: UMCS CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-05-16'
+  end: '2026-05-16'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: UMCS 2026 site (archived)
+  url: https://web.archive.org/web/20260725104528/https://umcybersec.site/
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

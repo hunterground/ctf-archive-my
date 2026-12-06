@@ -1,0 +1,31 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers
+name: Battle of Hackers (BOH)
+country: MY
+organizer:
+  name: Asia Pacific University of Technology & Innovation (APU), Forensic and Cyber Security Research Centre
+  website: https://www.apu.edu.my/
+website: https://battleofhackers.com/
+description: Annual capture-the-flag run by APU's Forensic and Cyber Security Research Centre; editions have also been branded ASEAN and International Battle of Hackers.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: active
+verification: verified
+references:
+- title: Battle of Hackers official site
+  url: https://battleofhackers.com/
+  type: official_website
+  accessed: '2026-12-01'
+- title: APU
+  url: https://www.apu.edu.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Competition name normalised to Battle of Hackers (BOH); edition names preserve ASEAN/International branding.

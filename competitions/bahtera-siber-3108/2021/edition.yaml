@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: bahtera-siber-3108-2021
+competition_id: bahtera-siber-3108
+year: 2021
+name: 3108 CTF 2021
+status: completed
+verification: corroborated
+dates:
+  start: '2021-08-31'
+  end: '2021-08-31'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Bahtera Siber official site
+  url: https://bahterasiber.my/
+  type: official_website
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

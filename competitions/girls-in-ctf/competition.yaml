@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: girls-in-ctf
+name: Girls in CTF
+country: MY
+organizer:
+  name: RE:HACK
+  website: https://www.rehack.my/
+website: https://girls-in-ctf.site/
+description: Capture-the-flag series for women in cybersecurity, run by RE:HACK.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: Girls in CTF official site
+  url: https://girls-in-ctf.site/
+  type: official_website
+  accessed: '2026-12-01'
+- title: RE:HACK
+  url: https://www.rehack.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The official site states the series is crafted and run by RE:HACK. Only month-level dates are published for the 2023-2026 editions, so ISO dates are null.

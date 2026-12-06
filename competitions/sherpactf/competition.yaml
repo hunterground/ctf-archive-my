@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: sherpactf
+name: SherpaCTF
+country: MY
+organizer:
+  name: SherpaSec
+  website: https://sherpasec.org/
+website: https://sherpasec.org/
+description: Capture-the-flag organised by SherpaSec, a Malaysian volunteer-based cybersecurity community.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: SherpaSec
+  url: https://sherpasec.org/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: null

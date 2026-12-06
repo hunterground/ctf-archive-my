@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: greenhat
+name: KL GreenHAT Challenge
+country: MY
+organizer:
+  name: UniKL MIIT Computer System Security Club
+  website: https://www.unikl.edu.my/
+website: null
+description: Hacking competition organised by the UniKL MIIT Computer System Security Club.
+metadata:
+  established_year: 2010
+  recurring: true
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: KL GreenHAT 2011 page
+  url: https://www.facebook.com/p/KL-GreenHAT-2011-100071994294840/
+  type: other
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: Treated as a separate event from Game of Hackers (GOH). Both were run by the same UniKL MIIT club, but no source establishes that GOH is a renaming of GreenHAT.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: goh-2023
+competition_id: goh
+year: 2023
+name: GOH CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-11-21'
+  end: '2023-11-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GOH 2023 link list
+  url: https://linktr.ee/goh.miit
+  type: organizer_announcement
+  accessed: '2026-12-01'
+- title: GOH CTF 2023 writeups
+  url: https://github.com/warlocksmurf/localctf-writeups/tree/main/goh2023
+  type: writeup
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

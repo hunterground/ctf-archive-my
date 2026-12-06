@@ -1,0 +1,29 @@
+schema_version: '1.0'
+id: cydes-cyber-warzone
+name: CYDES Cyber Warzone
+country: MY
+organizer:
+  name: National Cyber Security Agency (NACSA), Malaysia
+  website: https://www.nacsa.gov.my/
+website: https://cydes.my/
+description: Capture-the-flag competition at the CYDES national cybersecurity exhibition.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: CYDES
+  url: https://cydes.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: NACSA
+  url: https://www.nacsa.gov.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: NACSA organizes CYDES; the CTF's own operator is not separately recorded.

@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: reun10n-ctf-2026
+competition_id: reun10n-ctf
+year: 2026
+name: RE:UN10N CTF 2026
+status: unknown
+verification: unverified
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references: []
+challenge_materials_imported: false
+notes: The tracker lists a 2026 edition without a date, link or other details; not independently confirmed.

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: i-hack-2016
+competition_id: i-hack
+year: 2016
+name: iHack 2016
+status: completed
+verification: corroborated
+dates:
+  start: '2016-04-23'
+  end: '2016-04-24'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: iHack 2016 competition page (archived)
+  url: https://web.archive.org/web/20160229132405/http://fskm.uitm.edu.my/ihack/index.php/competition
+  type: third_party_archive
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

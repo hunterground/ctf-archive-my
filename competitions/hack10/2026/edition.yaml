@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hack10-2026
+competition_id: hack10
+year: 2026
+name: Hack@10 International CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-04-18'
+  end: '2026-04-18'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Hack@10 2026 Instagram
+  url: https://www.instagram.com/hack10.uniten/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null

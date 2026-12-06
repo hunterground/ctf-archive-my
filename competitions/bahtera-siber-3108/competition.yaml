@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: bahtera-siber-3108
+name: 3108 CTF
+country: MY
+organizer:
+  name: Bahtera Siber
+  website: https://bahterasiber.my/
+website: https://bahterasiber.my/
+description: Malaysian-themed capture-the-flag organised by Bahtera Siber since 2021.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats: []
+status: active
+verification: verified
+references:
+- title: Bahtera Siber official site
+  url: https://bahterasiber.my/
+  type: official_website
+  accessed: '2026-12-01'
+- title: Malaysian CTF Tracker (source list)
+  url: https://github.com/rectifyq/malaysian-ctf-tracker
+  type: other
+  accessed: '2026-12-01'
+notes: The official site describes Bahtera Siber as a Malaysian-themed CTF organizer and the organizer of 3108 CTF since 2021.

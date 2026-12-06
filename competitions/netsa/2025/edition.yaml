@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: netsa-2025
+competition_id: netsa
+year: 2025
+name: NETSA Skill Challenge CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-05-24'
+  end: '2025-05-24'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: NETSA CTF 2025 report (MMU)
+  url: https://www.mmu.edu.my/2025/06/n3wbees-places-in-top-5-at-utem-netsa-ctf-2025/
+  type: other
+  accessed: '2026-12-01'
+challenge_materials_imported: false
+notes: null
