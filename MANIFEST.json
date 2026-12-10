@@ -1,6 +1,6 @@
 {
     "project": "Malaysian CTF Archive",
-    "short_name": "ctf-archive-my",
+    "short_name": "my-malaysia",
     "country_code": "MY",
     "contents": [
         ".github/workflows/sync-tracker.yml",
