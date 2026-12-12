@@ -902,7 +902,261 @@
           "divisions": [],
           "name": "Wargames.MY 2024",
           "path": "competitions/wargames-my/2024",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "wargames-my-2024-main-blockchain-001",
+                  "name": "Bank_Vaults",
+                  "path": "competitions/wargames-my/2024/rounds/main/blockchain/001-bank-vaults",
+                  "slug": "001-bank-vaults"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "wargames-my-2024-main-blockchain-002",
+                  "name": "Death_Star_2.0",
+                  "path": "competitions/wargames-my/2024/rounds/main/blockchain/002-death-star-2-0",
+                  "slug": "002-death-star-2-0"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "wargames-my-2024-main-blockchain-003",
+                  "name": "Dungeons_and_Naga",
+                  "path": "competitions/wargames-my/2024/rounds/main/blockchain/003-dungeons-and-naga",
+                  "slug": "003-dungeons-and-naga"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "wargames-my-2024-main-blockchain-004",
+                  "name": "Gentleman",
+                  "path": "competitions/wargames-my/2024/rounds/main/blockchain/004-gentleman",
+                  "slug": "004-gentleman"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "wargames-my-2024-main-blockchain-005",
+                  "name": "Guess_it",
+                  "path": "competitions/wargames-my/2024/rounds/main/blockchain/005-guess-it",
+                  "slug": "005-guess-it"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-001",
+                  "name": "Credentials",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/001-credentials",
+                  "slug": "001-credentials"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-002",
+                  "name": "Hohoho_3",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/002-hohoho-3",
+                  "slug": "002-hohoho-3"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-003",
+                  "name": "Hohoho_3_continue",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/003-hohoho-3-continue",
+                  "slug": "003-hohoho-3-continue"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-004",
+                  "name": "RickS_Algorithm",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/004-ricks-algorithm",
+                  "slug": "004-ricks-algorithm"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-005",
+                  "name": "RickS_Algorithm_2",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/005-ricks-algorithm-2",
+                  "slug": "005-ricks-algorithm-2"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-006",
+                  "name": "curve",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/006-curve",
+                  "slug": "006-curve"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-007",
+                  "name": "isogeny",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/007-isogeny",
+                  "slug": "007-isogeny"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-008",
+                  "name": "lpn",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/008-lpn",
+                  "slug": "008-lpn"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wargames-my-2024-main-crypto-009",
+                  "name": "lwe",
+                  "path": "competitions/wargames-my/2024/rounds/main/crypto/009-lwe",
+                  "slug": "009-lwe"
+                },
+                {
+                  "category": "forensics",
+                  "id": "wargames-my-2024-main-forensics-001",
+                  "name": "I_Cant_Manipulate_People",
+                  "path": "competitions/wargames-my/2024/rounds/main/forensics/001-i-cant-manipulate-people",
+                  "slug": "001-i-cant-manipulate-people"
+                },
+                {
+                  "category": "forensics",
+                  "id": "wargames-my-2024-main-forensics-002",
+                  "name": "Oh_Man",
+                  "path": "competitions/wargames-my/2024/rounds/main/forensics/002-oh-man",
+                  "slug": "002-oh-man"
+                },
+                {
+                  "category": "forensics",
+                  "id": "wargames-my-2024-main-forensics-003",
+                  "name": "Unwanted_Meow",
+                  "path": "competitions/wargames-my/2024/rounds/main/forensics/003-unwanted-meow",
+                  "slug": "003-unwanted-meow"
+                },
+                {
+                  "category": "misc",
+                  "id": "wargames-my-2024-main-misc-001",
+                  "name": "Christmas_GIFt",
+                  "path": "competitions/wargames-my/2024/rounds/main/misc/001-christmas-gift",
+                  "slug": "001-christmas-gift"
+                },
+                {
+                  "category": "misc",
+                  "id": "wargames-my-2024-main-misc-002",
+                  "name": "Invisible_Ink",
+                  "path": "competitions/wargames-my/2024/rounds/main/misc/002-invisible-ink",
+                  "slug": "002-invisible-ink"
+                },
+                {
+                  "category": "misc",
+                  "id": "wargames-my-2024-main-misc-003",
+                  "name": "The_DCM_Meta",
+                  "path": "competitions/wargames-my/2024/rounds/main/misc/003-the-dcm-meta",
+                  "slug": "003-the-dcm-meta"
+                },
+                {
+                  "category": "misc",
+                  "id": "wargames-my-2024-main-misc-004",
+                  "name": "Watermarked",
+                  "path": "competitions/wargames-my/2024/rounds/main/misc/004-watermarked",
+                  "slug": "004-watermarked"
+                },
+                {
+                  "category": "pwn",
+                  "id": "wargames-my-2024-main-pwn-001",
+                  "name": "Scanner",
+                  "path": "competitions/wargames-my/2024/rounds/main/pwn/001-scanner",
+                  "slug": "001-scanner"
+                },
+                {
+                  "category": "pwn",
+                  "id": "wargames-my-2024-main-pwn-002",
+                  "name": "screenwriter",
+                  "path": "competitions/wargames-my/2024/rounds/main/pwn/002-screenwriter",
+                  "slug": "002-screenwriter"
+                },
+                {
+                  "category": "rev",
+                  "id": "wargames-my-2024-main-rev-001",
+                  "name": "Drivers",
+                  "path": "competitions/wargames-my/2024/rounds/main/rev/001-drivers",
+                  "slug": "001-drivers"
+                },
+                {
+                  "category": "rev",
+                  "id": "wargames-my-2024-main-rev-002",
+                  "name": "Stones",
+                  "path": "competitions/wargames-my/2024/rounds/main/rev/002-stones",
+                  "slug": "002-stones"
+                },
+                {
+                  "category": "rev",
+                  "id": "wargames-my-2024-main-rev-003",
+                  "name": "Sudoku",
+                  "path": "competitions/wargames-my/2024/rounds/main/rev/003-sudoku",
+                  "slug": "003-sudoku"
+                },
+                {
+                  "category": "rev",
+                  "id": "wargames-my-2024-main-rev-004",
+                  "name": "VirtualBox",
+                  "path": "competitions/wargames-my/2024/rounds/main/rev/004-virtualbox",
+                  "slug": "004-virtualbox"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-001",
+                  "name": "Code_Sharing",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/001-code-sharing",
+                  "slug": "001-code-sharing"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-002",
+                  "name": "Dear_Admin",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/002-dear-admin",
+                  "slug": "002-dear-admin"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-003",
+                  "name": "Secret_2",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/003-secret-2",
+                  "slug": "003-secret-2"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-004",
+                  "name": "Secret_2_continued",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/004-secret-2-continued",
+                  "slug": "004-secret-2-continued"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-005",
+                  "name": "Warmup_2",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/005-warmup-2",
+                  "slug": "005-warmup-2"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-006",
+                  "name": "Wizards_Chamber",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/006-wizards-chamber",
+                  "slug": "006-wizards-chamber"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-007",
+                  "name": "WordMarket",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/007-wordmarket",
+                  "slug": "007-wordmarket"
+                },
+                {
+                  "category": "web",
+                  "id": "wargames-my-2024-main-web-008",
+                  "name": "myFile",
+                  "path": "competitions/wargames-my/2024/rounds/main/web/008-myfile",
+                  "slug": "008-myfile"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/wargames-my/2024/rounds/main"
+            }
+          ],
           "year": 2024
         }
       ],
